@@ -15,9 +15,14 @@ A free prompt that turns Claude into a live case interviewer. It runs candidate-
 
 No Project? Paste the prompt into a normal chat, attach one to three PDFs, then type **start**.
 
-## Casebooks included
+## How to use the prompt
 
-The prompt only uses these:
+- Type `start`, then pick a casebook and case type (or say `random`).
+- Claude reads the opening prompt, then you lead: clarify, structure, ask for data, do the maths, recommend.
+- After the case you get a Pass/Fail verdict and feedback.
+- For other practice, type `chart drill`, `market sizing` or `mental math`.
+
+## Casebooks included
 
 - Booth 2025
 - Columbia 2021
@@ -28,12 +33,7 @@ The prompt only uses these:
 - ESADE MBA Casebook
 - Darden Case Book 2018-2019
 - Wharton Casebook 2024-2026
-
-## Tips
-
-- Say which casebook and case type you want, or say "random".
-- Ask for a chart drill, market sizing or mental math for shorter practice.
-- Talk through your structure and maths as you would in a real interview using the mic word-to-text option.
+- *Case in Point 9* by Marc Cosentino (2016)
 
 ## Limits
 
