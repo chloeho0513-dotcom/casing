@@ -9,7 +9,7 @@ A free prompt that turns Claude into a live case interviewer. It runs candidate-
 
 ## Quick start
 
-1. Download both files above and unzip `Casebooks.zip`.
+1. Download both files above and unzip `Casebooks for Case runs.zip`.
 2. In Claude, create a **Project**. Paste the prompt into the project instructions and upload the unzipped casebook PDFs to the project.
 3. Open a chat in the project and type **start**.
 
