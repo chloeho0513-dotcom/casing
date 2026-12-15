@@ -32,7 +32,7 @@ No Project? Paste the prompt into a normal chat, attach one to three PDFs, then 
 - Penn Casebook with Practice Cases
 - ESADE MBA Casebook
 - Darden Case Book 2018-2019
-- Wharton Casebook 2024-2026
+- Wharton Casebook 2024-2025
 
 ## Limits
 
