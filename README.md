@@ -1,6 +1,6 @@
 # Case Interview Practice Partner
 
-A free prompt that turns Claude into a live case interviewer. It runs candidate-led mock cases taken only from the casebooks in this repo, caps each case at 30 minutes, and ends with a pass/fail verdict and feedback.
+A free prompt that turns Claude into a live case interviewer. It runs candidate-led mock cases taken only from  **credible casebooks** in this repo, caps each case at 30 minutes, and ends with a pass/fail verdict and feedback.
 
 ## What's in this repo
 
