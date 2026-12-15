@@ -33,7 +33,6 @@ No Project? Paste the prompt into a normal chat, attach one to three PDFs, then 
 - ESADE MBA Casebook
 - Darden Case Book 2018-2019
 - Wharton Casebook 2024-2026
-- *Case in Point 9* by Marc Cosentino (2016)
 
 ## Limits
 
